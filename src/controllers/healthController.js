@@ -8,4 +8,11 @@ function getHealth(_request, response) {
   })
 }
 
-module.exports = { getHealth }
+function getHelloWorld(_request, response) {
+  response.json({
+    message: 'Hello world',
+    date: new Date().toISOString(),
+  })
+}
+
+module.exports = { getHealth, getHelloWorld }
